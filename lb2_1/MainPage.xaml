@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="lb2_1.MainPage">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="20">
+
+            <!-- Заголовок -->
+            <Label Text="Опросник" 
+                   FontSize="24" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center"/>
+
+            <!-- Вопрос 1 -->
+            <Label Text="1. Как часто вы занимаетесь спортом?"
+                   FontSize="18"/>
+
+            <Picker x:Name="sportPicker"
+                    Title="Выберите вариант ответа">
+                <Picker.Items>
+                    <x:String>Каждый день</x:String>
+                    <x:String>Несколько раз в неделю</x:String>
+                    <x:String>Раз в неделю</x:String>
+                    <x:String>Редко</x:String>
+                    <x:String>Никогда</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Вопрос 2 -->
+            <Label Text="2. Сколько часов в день вы проводите за компьютером?"
+                   FontSize="18"/>
+
+            <Picker x:Name="computerPicker"
+                    Title="Выберите вариант ответа">
+                <Picker.Items>
+                    <x:String>Менее 2 часов</x:String>
+                    <x:String>2-4 часа</x:String>
+                    <x:String>4-6 часов</x:String>
+                    <x:String>6-8 часов</x:String>
+                    <x:String>Более 8 часов</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Вопрос 3 -->
+            <Label Text="3. Какую платформу вы предпочитаете для разработки?"
+                   FontSize="18"/>
+
+            <Picker x:Name="platformPicker"
+                    Title="Выберите вариант ответа">
+                <Picker.Items>
+                    <x:String>Windows</x:String>
+                    <x:String>macOS</x:String>
+                    <x:String>Linux</x:String>
+                    <x:String>Android</x:String>
+                    <x:String>iOS</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Вопрос 4 -->
+            <Label Text="4. Какой ваш опыт работы с MAUI?"
+                   FontSize="18"/>
+
+            <Picker x:Name="experiencePicker"
+                    Title="Выберите вариант ответа">
+                <Picker.Items>
+                    <x:String>Нет опыта</x:String>
+                    <x:String>Начинающий (менее 6 месяцев)</x:String>
+                    <x:String>Средний (6-12 месяцев)</x:String>
+                    <x:String>Продвинутый (более 1 года)</x:String>
+                    <x:String>Эксперт</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Кнопка отправки -->
+            <Button Text="Отправить ответы" 
+                    Clicked="OnSubmitClicked"
+                    BackgroundColor="#512BD4"
+                    TextColor="White"
+                    FontSize="18"
+                    HeightRequest="50"
+                    Margin="0,20,0,0"/>
+
+            <!-- Результаты -->
+            <Label x:Name="resultLabel"
+                   Text=""
+                   FontSize="16"
+                   TextColor="Green"
+                   IsVisible="False"/>
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
